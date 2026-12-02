@@ -37,7 +37,7 @@ export const PROFILE = {
   email: 'keerthanahg26@gmail.com',
   github: 'https://github.com/hgKeerthana',
   linkedin: 'https://www.linkedin.com/in/keerthana-hg-183bb7444/',
-  defaultPortrait: '/src/assets/images/profile_portrait_1796205983984.jpg',
+  defaultPortrait: '/assets/aistudio/WhatsApp_Image_2026-10-31_at_9.34.09_AM_3b60202b.jpeg',
   heroIntro:
     'Building thoughtful software at the intersection of artificial intelligence, data analysis, and modern web engineering. Currently pursuing my B.Tech in AI & ML at REVA University.',
   aboutBio:

@@ -105,14 +105,14 @@ export default function HeroSection({
             transition={{ duration: 0.5, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-5 flex flex-col"
           >
-            <div className="relative flex-1 min-h-[340px] lg:min-h-[420px] rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 group">
+            <div className="relative flex-1 aspect-[4/5] lg:aspect-auto lg:min-h-[420px] lg:max-h-[470px] rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 group">
               {!imgError ? (
                 <img
                   src={portraitSrc}
                   alt="HG Keerthana professional portrait"
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}
-                  className="w-full h-full object-cover object-top"
+                  className="w-full h-full object-cover object-[50%_18%] scale-[1.06]"
                 />
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center gap-3 p-8 bg-gradient-to-br from-slate-100 to-slate-200 text-slate-600">
